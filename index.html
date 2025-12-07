@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Pro | The Future on Your Wrist</title>
+    <meta name="description" content="Experience the next generation of smartwatch technology. NEXUS Pro - Where innovation meets elegance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⌚</span>
+                <span class="logo-text">NEXUS<span class="logo-accent">Pro</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#specs">Specs</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#buy" class="nav-cta">Buy Now</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb gradient-orb-1"></div>
+            <div class="gradient-orb gradient-orb-2"></div>
+            <div class="gradient-orb gradient-orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    Next Generation Wearable
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    <span class="title-line">The Future</span>
+                    <span class="title-line gradient-text">On Your Wrist</span>
+                </h1>
+                <p class="hero-description animate-fade-up delay-2">
+                    Experience unprecedented technology with NEXUS Pro. Advanced health monitoring, seamless connectivity, and stunning design crafted for the modern innovator.
+                </p>
+                <div class="hero-buttons animate-fade-up delay-3">
+                    <a href="#buy" class="btn btn-primary">
+                        <span>Pre-Order Now</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#demo" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3"/>
+                        </svg>
+                        <span>Watch Demo</span>
+                    </a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat">
+                        <span class="stat-number" data-count="72">0</span><span class="stat-suffix">hrs</span>
+                        <span class="stat-label">Battery Life</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">m</span>
+                        <span class="stat-label">Water Resistant</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Health Metrics</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-product animate-fade-up delay-2">
+                <div class="product-showcase">
+                    <div class="product-glow"></div>
+                    <div class="product-ring ring-1"></div>
+                    <div class="product-ring ring-2"></div>
+                    <div class="product-ring ring-3"></div>
+                    <div class="smartwatch-container">
+                        <div class="smartwatch">
+                            <div class="watch-body">
+                                <div class="watch-screen">
+                                    <div class="screen-content">
+                                        <div class="time-display">
+                                            <span class="time" id="watchTime">10:30</span>
+                                            <span class="date">FRI, DEC 5</span>
+                                        </div>
+                                        <div class="health-ring">
+                                            <svg viewBox="0 0 100 100">
+                                                <circle class="ring-bg" cx="50" cy="50" r="45"/>
+                                                <circle class="ring-progress ring-move" cx="50" cy="50" r="45"/>
+                                                <circle class="ring-progress ring-exercise" cx="50" cy="50" r="38"/>
+                                                <circle class="ring-progress ring-stand" cx="50" cy="50" r="31"/>
+                                            </svg>
+                                        </div>
+                                        <div class="quick-stats">
+                                            <div class="quick-stat">
+                                                <span class="qs-icon">❤️</span>
+                                                <span class="qs-value">72</span>
+                                            </div>
+                                            <div class="quick-stat">
+                                                <span class="qs-icon">🔥</span>
+                                                <span class="qs-value">420</span>
+                                            </div>
+                                            <div class="quick-stat">
+                                                <span class="qs-icon">👟</span>
+                                                <span class="qs-value">8.2k</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="watch-crown"></div>
+                                <div class="watch-button"></div>
+                            </div>
+                            <div class="watch-band watch-band-top"></div>
+                            <div class="watch-band watch-band-bottom"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-features">
+                    <div class="floating-card fc-1">
+                        <span class="fc-icon">💓</span>
+                        <span class="fc-text">ECG Monitor</span>
+                    </div>
+                    <div class="floating-card fc-2">
+                        <span class="fc-icon">🌡️</span>
+                        <span class="fc-text">Body Temp</span>
+                    </div>
+                    <div class="floating-card fc-3">
+                        <span class="fc-icon">🩸</span>
+                        <span class="fc-text">Blood O2</span>
+                    </div>
+                    <div class="floating-card fc-4">
+                        <span class="fc-icon">📡</span>
+                        <span class="fc-text">5G Ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Why Choose NEXUS Pro</span>
+                <h2 class="section-title">Revolutionary <span class="gradient-text">Features</span></h2>
+                <p class="section-description">Packed with cutting-edge technology designed to transform how you live, work, and stay healthy.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal" data-delay="0">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3>Advanced Health Monitoring</h3>
+                    <p>Continuous heart rate, ECG, blood oxygen, and body temperature tracking with medical-grade accuracy.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card reveal" data-delay="100">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h3>72-Hour Battery Life</h3>
+                    <p>Ultra-efficient power management ensures your watch keeps up with your longest adventures.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card reveal" data-delay="200">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>AI-Powered Insights</h3>
+                    <p>Machine learning algorithms provide personalized health recommendations and activity coaching.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card reveal" data-delay="300">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Titanium Build</h3>
+                    <p>Aerospace-grade titanium case with sapphire crystal display. Incredibly light, impossibly strong.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card reveal" data-delay="400">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5.5 20H8M8 20v-2M8 20h8m0 0h2.5M16 20v-2M16 20v-8a4 4 0 10-8 0v8"/>
+                            <path d="M6 8V7a6 6 0 1112 0v1"/>
+                        </svg>
+                    </div>
+                    <h3>50m Water Resistant</h3>
+                    <p>Swim, surf, or dive. Advanced water sealing technology keeps your watch protected in any condition.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card reveal" data-delay="500">
+                    <div class="feature-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <h3>Seamless Connectivity</h3>
+                    <p>5G, WiFi 6E, Bluetooth 5.3. Make calls, receive notifications, and stay connected anywhere.</p>
+                    <a href="#" class="feature-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Video Section -->
+    <section class="demo" id="demo">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">See It In Action</span>
+                <h2 class="section-title">Experience <span class="gradient-text">NEXUS Pro</span></h2>
+                <p class="section-description">Watch how NEXUS Pro seamlessly integrates into your daily life.</p>
+            </div>
+            <div class="video-container reveal">
+                <div class="video-frame">
+                    <div class="video-glow"></div>
+                    <div class="video-wrapper">
+                        <div class="video-placeholder" id="videoPlaceholder">
+                            <div class="video-bg-animation">
+                                <div class="vba-circle"></div>
+                            </div>
+                            <button class="play-button" id="playButton">
+                                <div class="play-ripple"></div>
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
+                                </svg>
+                            </button>
+                            <div class="video-info">
+                                <span class="video-duration">2:45</span>
+                                <span class="video-title">NEXUS Pro - Official Launch Film</span>
+                            </div>
+                        </div>
+                        <iframe 
+                            id="demoVideo" 
+                            src="" 
+                            data-src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                <div class="video-features">
+                    <div class="vf-item">
+                        <span class="vf-icon">🎬</span>
+                        <span class="vf-text">4K Quality</span>
+                    </div>
+                    <div class="vf-item">
+                        <span class="vf-icon">🎵</span>
+                        <span class="vf-text">Dolby Atmos</span>
+                    </div>
+                    <div class="vf-item">
+                        <span class="vf-icon">⏱️</span>
+                        <span class="vf-text">2:45 Runtime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Section -->
+    <section class="specs" id="specs">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Under The Hood</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Specifications</span></h2>
+                <p class="section-description">Every detail engineered for excellence.</p>
+            </div>
+            <div class="specs-container">
+                <div class="specs-visual reveal">
+                    <div class="watch-exploded">
+                        <div class="exploded-layer layer-case">
+                            <div class="layer-label">Titanium Case</div>
+                        </div>
+                        <div class="exploded-layer layer-display">
+                            <div class="layer-label">AMOLED Display</div>
+                        </div>
+                        <div class="exploded-layer layer-chip">
+                            <div class="layer-label">N1 Neural Chip</div>
+                        </div>
+                        <div class="exploded-layer layer-sensors">
+                            <div class="layer-label">Sensor Array</div>
+                        </div>
+                        <div class="exploded-layer layer-battery">
+                            <div class="layer-label">Graphene Battery</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="specs-details">
+                    <div class="specs-grid">
+                        <div class="spec-card reveal" data-delay="0">
+                            <div class="spec-header">
+                                <span class="spec-icon">📱</span>
+                                <h4>Display</h4>
+                            </div>
+                            <ul class="spec-list">
+                                <li><span>Type</span><span>LTPO AMOLED</span></li>
+                                <li><span>Size</span><span>1.9" / 2.1"</span></li>
+                                <li><span>Resolution</span><span>502 x 410 px</span></li>
+                                <li><span>Brightness</span><span>3000 nits</span></li>
+                                <li><span>Protection</span><span>Sapphire Crystal</span></li>
+                            </ul>
+                        </div>
+                        <div class="spec-card reveal" data-delay="100">
+                            <div class="spec-header">
+                                <span class="spec-icon">⚡</span>
+                                <h4>Performance</h4>
+                            </div>
+                            <ul class="spec-list">
+                                <li><span>Chipset</span><span>N1 Neural Chip</span></li>
+                                <li><span>RAM</span><span>2GB LPDDR5</span></li>
+                                <li><span>Storage</span><span>64GB</span></li>
+                                <li><span>OS</span><span>NexusOS 4.0</span></li>
+                                <li><span>AI Engine</span><span>Tensor NPU</span></li>
+                            </ul>
+                        </div>
+                        <div class="spec-card reveal" data-delay="200">
+                            <div class="spec-header">
+                                <span class="spec-icon">🔋</span>
+                                <h4>Battery</h4>
+                            </div>
+                            <ul class="spec-list">
+                                <li><span>Capacity</span><span>580 mAh</span></li>
+                                <li><span>Life</span><span>Up to 72 hrs</span></li>
+                                <li><span>Charging</span><span>45W Fast Charge</span></li>
+                                <li><span>Full Charge</span><span>30 minutes</span></li>
+                                <li><span>Wireless</span><span>Qi2 Compatible</span></li>
+                            </ul>
+                        </div>
+                        <div class="spec-card reveal" data-delay="300">
+                            <div class="spec-header">
+                                <span class="spec-icon">📡</span>
+                                <h4>Connectivity</h4>
+                            </div>
+                            <ul class="spec-list">
+                                <li><span>Cellular</span><span>5G / LTE</span></li>
+                                <li><span>WiFi</span><span>WiFi 6E</span></li>
+                                <li><span>Bluetooth</span><span>5.3 LE Audio</span></li>
+                                <li><span>NFC</span><span>Yes</span></li>
+                                <li><span>GPS</span><span>Multi-band GNSS</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Choose Your Edition</span>
+                <h2 class="section-title">Find Your Perfect <span class="gradient-text">NEXUS Pro</span></h2>
+                <p class="section-description">Three editions designed for different lifestyles.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card reveal" data-delay="0">
+                    <div class="pricing-header">
+                        <span class="pricing-tier">Essential</span>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">399</span>
+                        </div>
+                        <p class="pricing-subtitle">Perfect for everyday use</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 44mm Aluminum Case</li>
+                        <li><span class="check">✓</span> Ion-X Glass Display</li>
+                        <li><span class="check">✓</span> 48hr Battery Life</li>
+                        <li><span class="check">✓</span> Heart Rate & SpO2</li>
+                        <li><span class="check">✓</span> GPS + WiFi</li>
+                        <li><span class="x">×</span> Cellular Connectivity</li>
+                        <li><span class="x">×</span> ECG & Temperature</li>
+                    </ul>
+                    <a href="#buy" class="btn btn-outline">Select Essential</a>
+                </div>
+                <div class="pricing-card featured reveal" data-delay="100">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <span class="pricing-tier">Pro</span>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">599</span>
+                        </div>
+                        <p class="pricing-subtitle">For the serious enthusiast</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 44mm/49mm Titanium Case</li>
+                        <li><span class="check">✓</span> Sapphire Crystal Display</li>
+                        <li><span class="check">✓</span> 72hr Battery Life</li>
+                        <li><span class="check">✓</span> All Health Sensors</li>
+                        <li><span class="check">✓</span> GPS + WiFi + Cellular</li>
+                        <li><span class="check">✓</span> ECG & Body Temperature</li>
+                        <li><span class="x">×</span> Exclusive Watch Faces</li>
+                    </ul>
+                    <a href="#buy" class="btn btn-primary">Select Pro</a>
+                </div>
+                <div class="pricing-card reveal" data-delay="200">
+                    <div class="pricing-header">
+                        <span class="pricing-tier">Ultra</span>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">899</span>
+                        </div>
+                        <p class="pricing-subtitle">The ultimate experience</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 49mm Carbon Titanium</li>
+                        <li><span class="check">✓</span> Flat Sapphire Display</li>
+                        <li><span class="check">✓</span> 96hr Battery Life</li>
+                        <li><span class="check">✓</span> All Pro Features</li>
+                        <li><span class="check">✓</span> Satellite SOS</li>
+                        <li><span class="check">✓</span> Depth Gauge (100m)</li>
+                        <li><span class="check">✓</span> Exclusive Watch Faces</li>
+                    </ul>
+                    <a href="#buy" class="btn btn-outline">Select Ultra</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">What People Say</span>
+                <h2 class="section-title">Loved by <span class="gradient-text">Innovators</span></h2>
+                <p class="section-description">Join thousands of satisfied NEXUS Pro users worldwide.</p>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonials-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"The NEXUS Pro has completely transformed how I track my health. The accuracy of the sensors is incredible, and the battery life is unmatched."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Alex Chen">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Alex Chen</span>
+                                <span class="author-title">Tech Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"As a professional athlete, I need reliable data. NEXUS Pro delivers precision metrics that help me optimize my training every single day."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Miller">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah Miller</span>
+                                <span class="author-title">Olympic Swimmer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"The design is absolutely stunning. It's the first smartwatch that I'm proud to wear with a suit. The titanium finish is pure elegance."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="James Wilson">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">James Wilson</span>
+                                <span class="author-title">Creative Director</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"The ECG feature detected an irregular heartbeat that my doctor confirmed. NEXUS Pro literally saved my life. Can't recommend it enough."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Emily Foster">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Emily Foster</span>
+                                <span class="author-title">Marketing Executive</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"I've tried every smartwatch on the market. Nothing comes close to the NEXUS Pro in terms of features, build quality, and user experience."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="David Park">
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">David Park</span>
+                                <span class="author-title">Tech Reviewer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn prev" id="prevBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn next" id="nextBtn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="buy">
+        <div class="cta-bg">
+            <div class="cta-gradient"></div>
+            <div class="cta-particles"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <div class="cta-badge">
+                    <span class="badge-pulse"></span>
+                    Limited Time Offer
+                </div>
+                <h2 class="cta-title">Ready to Experience the <span class="gradient-text">Future</span>?</h2>
+                <p class="cta-description">Pre-order now and get exclusive early-bird pricing plus a free premium band worth $99.</p>
+                <div class="cta-countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">12</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">08</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">45</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-separator">:</div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">30</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">
+                        <span>Pre-Order Now - $599</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="cta-trust">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span>Secure Payment</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="3" width="22" height="18" rx="2" ry="2"/>
+                            <line x1="1" y1="9" x2="23" y2="9"/>
+                        </svg>
+                        <span>Free Shipping</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                            <polyline points="17 6 23 6 23 12"/>
+                        </svg>
+                        <span>30-Day Returns</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">⌚</span>
+                        <span class="logo-text">NEXUS<span class="logo-accent">Pro</span></span>
+                    </a>
+                    <p>Redefining wearable technology for the modern world.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#specs">Specifications</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Compare</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">User Manual</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NEXUS Pro. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
